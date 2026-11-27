@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+backend/.env
+*.db
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+# Data & models (large / environment-specific)
+dataset/*.csv
+models/*.joblib
+models/model_meta.json
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
